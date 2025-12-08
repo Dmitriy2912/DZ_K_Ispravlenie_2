@@ -8,5 +8,5 @@ fun main(){
 
     val camelCase = if (commission < 35) 35.0 else commission
 
-    println("${camelCase} rub")
+    println("${camelCase} руб")
 }
